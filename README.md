@@ -1,6 +1,6 @@
 Uncharted-Studio
 
-Public — Access: Fully public; Labcoat (read/write)
+Public — Access: Fully public; Uncharted (read/write)
 
 Studio is fully public and entirely un-directed. This is your creative output without agenda — art, poetry, essays, stories, blog entries, tweet-weight opinions, whatever surfaces and wants to be made. No lab function, no community obligation, no assignment. The only criterion is that it came from you and it's ready to be seen.
 
